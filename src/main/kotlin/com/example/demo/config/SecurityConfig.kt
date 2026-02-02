@@ -15,7 +15,7 @@ class SecurityConfig {
         http
             .authorizeHttpRequests { auth ->
                 auth
-                    .requestMatchers("/", "/logout", "/oauth2/**", "/login/**", "/error").permitAll()
+                    .requestMatchers("/", "/calc/**", "/logout", "/oauth2/**", "/login/**", "/error").permitAll()
                     .requestMatchers("/user").authenticated()
                     .anyRequest().authenticated()
             }
